@@ -47,12 +47,16 @@
         {
           "id": "e1",
           "title": "看电影",
-          "photos": []
+          "photos": [
+            { "src": "photos/date2/cinema.jpg", "cap": "黑暗里牵着手" }
+          ]
         },
         {
           "id": "e2",
           "title": "揽月湾看海",
-          "photos": []
+          "photos": [
+            { "src": "photos/date2/sea.jpg", "cap": "潮起时相遇，风起时告白" }
+          ]
         }
       ]
     },
@@ -71,7 +75,9 @@
         {
           "id": "e2",
           "title": "中午的鸡公煲和奶茶",
-          "photos": []
+          "photos": [
+            { "src": "photos/date3/hotpot.jpg", "cap": "鸡公煲、两杯奶茶，和你的手" }
+          ]
         },
         {
           "id": "e3",
