@@ -145,6 +145,101 @@
           ]
         }
       ]
+    },
+    {
+      "id": "date4",
+      "title": "第四次约会",
+      "date": "2026.12.19",
+      "events": [
+        {
+          "id": "e1",
+          "title": "电影票",
+          "photos": [
+            {
+              "src": "photos/date4/ticket.jpg",
+              "cap": "10:05，曹妃甸金棕榈国际影城"
+            }
+          ]
+        },
+        {
+          "id": "e2",
+          "title": "《复仇者联盟5》",
+          "photos": [
+            {
+              "src": "photos/date4/film1.jpg",
+              "cap": "红光里的舱"
+            },
+            {
+              "src": "photos/date4/film2.jpg",
+              "cap": "雪山上的光环"
+            },
+            {
+              "src": "photos/date4/film3.jpg",
+              "cap": "托尔与闪电"
+            },
+            {
+              "src": "photos/date4/film4.jpg",
+              "cap": "雨夜楼间的蜘蛛侠"
+            },
+            {
+              "src": "photos/date4/film5.jpg",
+              "cap": "愿我们不会辜负 他给予的恩赐"
+            },
+            {
+              "src": "photos/date4/film6.jpg",
+              "cap": "面甲里的眼睛"
+            }
+          ]
+        },
+        {
+          "id": "e3",
+          "title": "中午的东北菜",
+          "photos": [
+            {
+              "src": "photos/date4/guobaorou.jpg",
+              "cap": "锅包肉"
+            },
+            {
+              "src": "photos/date4/yahuangdoujiao.jpg",
+              "cap": "鸭黄豆角"
+            }
+          ]
+        },
+        {
+          "id": "e4",
+          "title": "烤肉自助",
+          "photos": [
+            {
+              "src": "photos/date4/buffet.jpg",
+              "cap": "自助取餐台"
+            }
+          ]
+        },
+        {
+          "id": "e5",
+          "title": "好想来的零食",
+          "photos": [
+            {
+              "src": "photos/date4/snacks.jpg",
+              "cap": "一篮子零食，84 块"
+            }
+          ]
+        },
+        {
+          "id": "e6",
+          "title": "我们的合照",
+          "photos": [
+            {
+              "src": "photos/date4/selfie1.jpg",
+              "cap": "靠得很近的自拍"
+            },
+            {
+              "src": "photos/date4/selfie2.jpg",
+              "cap": "一起戴蝴蝶结贴纸"
+            }
+          ]
+        }
+      ]
     }
   ],
   "timeline": [
